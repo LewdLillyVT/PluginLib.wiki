@@ -7,8 +7,8 @@ Welcome to the **goCLI Developer Wiki**! This resource is designed to help devel
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
 - [Plugin Development Guides](#plugin-development-guides)
-  - [ForDevs.md](ForDevs.md)
-  - [ForDevs - How to make a safe plugin.md](ForDevs-%E2%80%90-How-to-make-a-safe-plugin)
+  - [ForDevs](ForDevs)
+  - [ForDevs - How to make a safe plugin](ForDevs-%E2%80%90-How-to-make-a-safe-plugin)
 - [FAQs](#faqs)
 - [Community Contributions](#community-contributions)
 - [Contact](#contact)
@@ -29,11 +29,11 @@ To begin developing plugins for `goCLI`, familiarize yourself with the following
 
 ## Plugin Development Guides
 
-### [ForDevs.md](ForDevs)
+### [ForDevs](ForDevs)
 
 This document provides a general introduction to creating plugins for `goCLI`. It covers the basics of plugin architecture, outlines best practices, and explains how JavaScript plugins can utilize Node.js/npm packages despite `goCLI` relying on the Otto interpreter, which does not natively support npm packages.
 
-### [ForDevs - How to make a safe plugin.md](ForDevs-%E2%80%90-How-to-make-a-safe-plugin)
+### [ForDevs - How to make a safe plugin](ForDevs-%E2%80%90-How-to-make-a-safe-plugin)
 
 In this guide, developers will learn best practices for creating safe plugins. This includes strategies for avoiding vulnerabilities, ensuring compatibility, and maintaining security standards throughout the development process.
 
@@ -44,7 +44,7 @@ If you have questions or need further clarification, check the FAQs section for 
 
 ## Community Contributions
 
-We encourage community contributions to enhance the `goCLI` ecosystem. If you would like to contribute your plugins or resources, please follow our contribution guidelines outlined in the [Plugin Developer Guide](ForDevs-How-to-make-a-safe-plugin.md).
+We encourage community contributions to enhance the `goCLI` ecosystem. If you would like to contribute your plugins or resources, please follow our contribution guidelines outlined in the [Plugin Developer Guide](ForDevs-%E2%80%90-How-to-make-a-safe-plugin).
 
 ## Contact
 
