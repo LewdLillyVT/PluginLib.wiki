@@ -29,7 +29,7 @@ To begin developing plugins for `goCLI`, familiarize yourself with the following
 
 ## Plugin Development Guides
 
-### [ForDevs.md](ForDevs.md)
+### [ForDevs.md](ForDevs)
 
 This document provides a general introduction to creating plugins for `goCLI`. It covers the basics of plugin architecture, outlines best practices, and explains how JavaScript plugins can utilize Node.js/npm packages despite `goCLI` relying on the Otto interpreter, which does not natively support npm packages.
 
