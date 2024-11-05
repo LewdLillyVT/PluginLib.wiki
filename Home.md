@@ -45,12 +45,12 @@ If you have questions or need further clarification, check the FAQs section for 
 
 ## Community Contributions
 
-We encourage community contributions to enhance the `goCLI` ecosystem. If you would like to contribute your plugins or resources, please follow our contribution guidelines outlined in the [Plugin Developer Guide](goCLI-Plugin-Developer-Guide.md).
+We encourage community contributions to enhance the `goCLI` ecosystem. If you would like to contribute your plugins or resources, please follow our contribution guidelines outlined in the [Plugin Developer Guide](ForDevs-How-to-make-a-safe-plugin.md).
 
 ## Contact
 
 For support or inquiries, feel free to reach out to the `goCLI` development team via GitHub issues or email.
 
 Thank you for contributing to the `goCLI` community!
-[ForDevs - How to make a safe plugin.md](https://github.com/user-attachments/files/17634045/ForDevs.-.How.to.make.a.safe.plugin.md)
-[ForDevs.md](https://github.com/user-attachments/files/17634047/ForDevs.md)
+[ForDevs - How to make a safe plugin.md](ForDevs-How-to-make-a-safe-plugin.md)
+[ForDevs.md](ForDevs.md)
