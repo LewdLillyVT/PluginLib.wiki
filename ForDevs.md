@@ -38,7 +38,7 @@ To use Node.js modules in your JavaScript plugins, you can include them at the t
     // Your actual plugin code starts here
  
 
-Here’s an example of how the top of your JavaScript plugin might look:
+Here’s an example of how your JavaScript plugin might look:
 
   
 
@@ -46,68 +46,39 @@ Here’s an example of how the top of your JavaScript plugin might look:
 
 // require: readline-sync
 
-  
-
 // Your actual plugin code starts here
-
 function factorial(n) {
-
-    if (n < 0) {
-
-        return "Invalid input. Please enter a non-negative integer.";
-
-    }
-
-    var result = 1;
-
-    for (var i = 1; i <= n; i++) {
-
-        result *= i;
-
-    }
-
-    return result;
-
+    if (n < 0) {
+        return "Invalid input. Please enter a non-negative integer.";
+    }
+    var result = 1; 
+    for (var i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
 }
 
-  
+function run() {
+    // Using the getInputFunction to get user input
+    var input = getInput("Enter a number to calculate its factorial:"); 
+    var number = parseInt(input); 
 
-function run(getInputFunction) {
+    if (isNaN(number)) {
+        consoleLog("Invalid input. Please enter a valid number.");
+        return "Invalid input. Please enter a valid number.";
+    }
 
-    // Using the getInputFunction to get user input
-
-    var input = getInputFunction("Enter a number to calculate its factorial:");
-
-    var number = parseInt(input);
-
-  
-
-    if (isNaN(number)) {
-
-        console.log("Invalid input. Please enter a valid number.");
-
-        return "Invalid input. Please enter a valid number.";
-
-    }
-
-  
-
-    var result = factorial(number);
-
-    var outputMessage = "The factorial of " + number + " is " + result + ".";
-
-    console.log(outputMessage);
-
-    return outputMessage;
-
+    var result = factorial(number); 
+    var outputMessage = "The factorial of " + number + " is " + result + "."; 
+    consoleLog(outputMessage);
+    return outputMessage;
 }
 
-  
+// Execute the run function
+run();
 
 // factorial.js by LewdLillyVT
-
 // https://github.com/LewdLillyVT/PluginLib
-
 // An example plugin to test the new node package manager integration feature
 
 ```
