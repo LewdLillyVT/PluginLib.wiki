@@ -34,7 +34,7 @@ To begin developing plugins for `goCLI`, familiarize yourself with the following
 
 This document provides a general introduction to creating plugins for `goCLI`. It covers the basics of plugin architecture, outlines best practices, and explains how JavaScript plugins can utilize Node.js/npm packages despite `goCLI` relying on the Otto interpreter, which does not natively support npm packages.
 
-### [ForDevs - How to make a safe plugin.md](ForDevs - How to make a safe plugin.md)
+### [ForDevs - How to make a safe plugin.md](ForDevs-How-to-make-a-safe-plugin.md)
 
 In this guide, developers will learn best practices for creating safe plugins. This includes strategies for avoiding vulnerabilities, ensuring compatibility, and maintaining security standards throughout the development process.
 
