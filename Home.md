@@ -38,7 +38,7 @@ This document provides a general introduction to creating plugins for `goCLI`. I
 
 In this guide, developers will learn best practices for creating safe plugins. This includes strategies for avoiding vulnerabilities, ensuring compatibility, and maintaining security standards throughout the development process.
 
-### [Plugin Developer Guide](goCLI-Plugin-Developer-Guide.md)
+### [Plugin Developer Guide](ForDevs-How-to-make-a-safe-plugin.md)
 
 Refer to the Plugin Developer Guide for detailed instructions on the folder structure, plugin requirements, supported plugin types, and example plugins. This guide will help you ensure your plugins meet `goCLI` standards.
 
