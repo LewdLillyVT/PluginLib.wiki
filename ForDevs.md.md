@@ -18,7 +18,7 @@ To use Node.js modules in your JavaScript plugins, you can include them at the t
 
   
 
-   ```bash
+   ```
 
    npm install readline-sync
 
