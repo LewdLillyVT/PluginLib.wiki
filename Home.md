@@ -9,7 +9,6 @@ Welcome to the **goCLI Developer Wiki**! This resource is designed to help devel
 - [Plugin Development Guides](#plugin-development-guides)
   - [ForDevs.md](ForDevs.md)
   - [ForDevs - How to make a safe plugin.md](ForDevs-How-to-make-a-safe-plugin.md)
-- [Plugin Developer Guide](goCLI-Plugin-Developer-Guide.md)
 - [FAQs](#faqs)
 - [Community Contributions](#community-contributions)
 - [Contact](#contact)
