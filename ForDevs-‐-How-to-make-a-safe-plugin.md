@@ -65,13 +65,14 @@ Each plugin must include a footer comment section, which `goCLI` uses to retriev
 
 - **The purpose of the plugin** (e.g., “Computes SHA-256 hash of a specified file”).
 - **Any usage notes** or required input formats.
+- **A link to the plugins repo or wiki page**
 
 ## Example Footer
 
 ```powershell
 # hash.ps1 by LewdLillyVT
-# Computes the SHA-256 hash of a specified file.
-# Usage: Provide the path of the file to hash.
+# Computes the SHA-256 hash of a specified file. Usage: Provide the path of the file to hash.
+# link-your-repo
 ```
 
 ## Example Plugin
