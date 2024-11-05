@@ -41,7 +41,7 @@ In this guide, developers will learn best practices for creating safe plugins. T
 
 ## FAQs
 
-If you have questions or need further clarification, check the FAQs section for common inquiries related to plugin development and usage.
+If you have questions or need further clarification, check the FAQs section for common inquiries related to plugin development and usage. (Coming Soon)
 
 ## Community Contributions
 
