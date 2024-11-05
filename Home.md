@@ -52,5 +52,3 @@ We encourage community contributions to enhance the `goCLI` ecosystem. If you wo
 For support or inquiries, feel free to reach out to the `goCLI` development team via GitHub issues or email.
 
 Thank you for contributing to the `goCLI` community!
-[ForDevs - How to make a safe plugin.md](ForDevs-How-to-make-a-safe-plugin.md)
-[ForDevs.md](ForDevs.md)
