@@ -52,12 +52,16 @@ To create a plugin:
 
 ### Input and Output Handling
 
-`goCLI` expects plugins to manage their own input and output. Plugins should:
+`goCLI` expects plugins to handle their own **input processing** independently. Your plugin should be designed to manage any input prompts, data validation, or formatting required to gather information from the user or system.
 
 - **Handle inputs** (e.g., file paths, user data) through script parameters or prompts.
 - **Print output** directly to the console. `goCLI` displays this output without additional processing.
 
-> **Note**: `goCLI` does not process inputs for plugins. Your plugin should implement all necessary input prompts and output handling.
+> **Note**: `goCLI` does not process inputs for plugins. Your plugin should implement all necessary input prompts.
+
+> **Summary**:
+>   - **Input**: Managed by the plugin (e.g., using prompts, arguments, or configuration settings). 
+>   - **Output**: Displayed by `goCLI` exactly as printed by the plugin.
 
 ### Plugin Information Footer
 
@@ -65,7 +69,7 @@ Each plugin must include a footer comment section, which `goCLI` uses to retriev
 
 - **The purpose of the plugin** (e.g., “Computes SHA-256 hash of a specified file”).
 - **Any usage notes** or required input formats.
-- **A link to the plugins repo or wiki page**
+- **A link to the plugins repo or wiki page**.
 
 ## Example Footer
 
@@ -77,8 +81,7 @@ Each plugin must include a footer comment section, which `goCLI` uses to retriev
 
 ## Example Plugin
 
-Here’s a PowerShell example that computes a SHA-256 hash for a given file.
-
+Here’s a PowerShell example that computes a SHA-256 hash for a given file:
 
 ```powershell
 # Prompt the user for the file path
@@ -100,7 +103,6 @@ if (Test-Path $FilePath) {
 } else {
     Write-Output "File not found: $FilePath"
 }
-
 ```
 
 ## Installing Plugins
