@@ -1,6 +1,6 @@
 # goCLI Plugin Developer Guide
 
-Welcome to the `goCLI` Plugin Developer Guide. This guide provides instructions for creating plugins compatible with `goCLI`, a CLI tool developed to support a wide range of customizable functionalities through user-created plugins. Plugins can be written in JavaScript, Python, or PowerShell.
+Welcome to the `goCLI` Plugin Developer Guide. This guide provides instructions for creating plugins compatible with `goCLI`, a CLI tool developed to support a wide range of customizable functionalities through user-created plugins. Plugins can be written in Python, or PowerShell.
 
 ## Table of Contents
 - [Folder Structure](#folder-structure)
@@ -27,8 +27,7 @@ Welcome to the `goCLI` Plugin Developer Guide. This guide provides instructions 
 
 ## Plugin Requirements
 
-1. **Naming**: The plugin filename should have an extension corresponding to its scripting language:
-   - `.js` for JavaScript
+1. **Naming**: The plugin filename should have an extension corresponding to its scripting language:t
    - `.py` for Python
    - `.ps1` for PowerShell
 2. **Placement**: Place all plugins in the `plugins` directory.
@@ -38,7 +37,6 @@ Welcome to the `goCLI` Plugin Developer Guide. This guide provides instructions 
 
 `goCLI` currently supports three scripting languages for plugins:
 
-- **JavaScript (.js)** — Executed using the Otto interpreter.
 - **Python (.py)** — Requires Python installed and accessible in the system PATH.
 - **PowerShell (.ps1)** — Runs with PowerShell. Ensure your system has an `ExecutionPolicy` that allows script execution (`Bypass` is recommended).
 
